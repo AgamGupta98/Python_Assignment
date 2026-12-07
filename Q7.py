@@ -1,0 +1,16 @@
+# star pattern(nexted loop)
+print('Agam Gupta')
+print('Class : CSE - 5TH A & Roll No: 0863CS241017')
+print('--------------------------------')
+print('Output:')
+
+for i in range(1,4):
+    for j in range(1,4):
+        if i==j or i>j:
+            print('*', end=' ')
+    print()
+for i in range(1,4):
+    for j in range(1,4):
+        if i == j or i<j:
+            print('*', end=' ')
+    print()
